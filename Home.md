@@ -1,1 +1,1 @@
-Welcome to the Cmder wiki!
+[Cmder For Sulime](https://github.com/exiahuang/Cmder/wiki/CmderHelp)
