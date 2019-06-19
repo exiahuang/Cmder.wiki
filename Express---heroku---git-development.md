@@ -37,6 +37,9 @@ http://localhost:3000
 
 # heroku
 
+
+![Heroku-Command](http://salesforcexytools.com/mystatic/media/CmderForSublime/CmderForSublime-003.png)
+
 ## heroku:login
 heroku:login
 
@@ -46,9 +49,12 @@ heroku:create
 ## git init
 
 git:init
+
 ```bash
 git init
 ```
+
+![Git-Command](http://salesforcexytools.com/mystatic/media/CmderForSublime/CmderForSublime-001.png)
 
 ## Initialize a git repository in a new or existing directory
 heroku:git:remote
@@ -108,6 +114,8 @@ git:push:origin_to_master
 * c8ad857 [2019/06/19 23:32:28] init express project  (HEAD -> master, heroku/master) [exiahuang]
 [2019-06-20 00:29:07][info] ********************************************************************************
 ```
+
+![Git-Command](http://salesforcexytools.com/mystatic/media/CmderForSublime/CmderForSublime-002.png)
 
 # Video
 
