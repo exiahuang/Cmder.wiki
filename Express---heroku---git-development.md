@@ -103,6 +103,12 @@ git:push:origin_to_master
 `git:log:pretty:n`
 `git:log:pretty:graph:n`
 
+```java
+[2019-06-20 00:29:07][info] ********************************************************************************
+* c8ad857 [2019/06/19 23:32:28] init express project  (HEAD -> master, heroku/master) [exiahuang]
+[2019-06-20 00:29:07][info] ********************************************************************************
+```
+
 # Video
 
 [![Yotube-Video](https://img.youtube.com/vi/Zj3xVUN8rpw/0.jpg)](https://www.youtube.com/watch?v=Zj3xVUN8rpw)
