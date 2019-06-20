@@ -110,8 +110,8 @@ Deploy To Github
 
 
 ```yml
-url: http://salesforcexytools.com/hexo-test
-root: /
+url: http://salesforcexytools.com
+root: /hexo-test
 
 deploy:
   type: git   
