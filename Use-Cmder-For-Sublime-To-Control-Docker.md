@@ -1,6 +1,10 @@
 
 # docker command
 
+
+![github setting](http://salesforcexytools.com/mystatic/media/CmderForSublime/CmderForSublime-Docker.png)
+
+
 | Lable | Command | Description |
 | ---- | ---- | ---- |
 | docker:images:digests:docker_image | docker images --digests ${input:docker_image_name} |  |
